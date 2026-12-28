@@ -198,11 +198,9 @@ My priority would be to improve extraction reliability and make the review proce
 
 ## Demo
 
-GitHub repository: <YOUR_GITHUB_REPOSITORY_URL>
+GitHub repository: https://github.com/Likhitha730/smart-invoice-verification
 
-Live application: <YOUR_DEPLOYED_APPLICATION_URL_OR_NA>
-
-Demo video (3–5 minutes): <YOUR_DEMO_VIDEO_LINK>
+Live application: https://smart-invoice-verification-aqektawybnn2lpqnxtdizh.streamlit.app/
 
 The demonstration will cover:
 - Uploading a normal invoice.
