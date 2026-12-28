@@ -1,0 +1,1 @@
+Set-Content -Path "packages.txt" -Value @("tesseract-ocr", "tesseract-ocr-eng")
